@@ -1,0 +1,19 @@
+{
+  "WartungsartenDialog.tsx": {
+    "name_wartungsart": "z. B. Ölwechsel",
+    "beschreibung_wartungsart": "Was wird gewartet, welche Schritte, Besonderheiten...",
+    "intervall_tage": "z. B. 180",
+    "kategorie": "Wähle eine Kategorie"
+  },
+  "WartungsprotokolleDialog.tsx": {
+    "bezeichnung": "z. B. Wartung-2026-001",
+    "wartungsart": "Welche Wartungsart?",
+    "fahrzeug_objekt": "z. B. PKW-ABC-123",
+    "faelligkeitsdatum": "Wann muss die Wartung erfolgen?",
+    "durchfuehrungsdatum": "Wann wurde die Wartung durchgeführt?",
+    "status": "Status auswählen",
+    "kosten": "z. B. 89,50",
+    "werkstatt": "z. B. Müller Autowerkstatt GmbH",
+    "notizen": "Besonderheiten, Mängel, Verschleiß, Ersatzteile..."
+  }
+}

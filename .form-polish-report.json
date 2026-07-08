@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Wartungsarten": {
+      "placeholders_set": 4,
+      "defaults_keys": ["kategorie"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten (Name, Beschreibung, Intervall, Kategorie). Keine applookup-Felder, keine Datumsbereiche, keine berechenbaren Größen."
+    },
+    "Wartungsprotokolle": {
+      "placeholders_set": 8,
+      "defaults_keys": ["faelligkeitsdatum", "status"],
+      "computed_keys": [],
+      "reason": "Protokoll-Erfassung mit Status-Lookup und Datumspaar (Fälligkeit/Durchführung). Kosten sind manuelle Eingabe vom Werkstatt-Angebot — keine berechnbare Größe. Applookup auf Wartungsarten enthält nur intervall_tage (nicht für Gesamtpreis relevant)."
+    }
+  }
+}

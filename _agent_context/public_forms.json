@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "wartungsarten",
+      "app_id": "6a4e5570ac044151905b7181",
+      "path": "/rest/apps/6a4e5570ac044151905b7181/records",
+      "allowed_fields": [
+        "name_wartungsart",
+        "beschreibung_wartungsart",
+        "intervall_tage",
+        "kategorie"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Wartungsarten — Formular"
+    },
+    {
+      "entity": "wartungsprotokolle",
+      "app_id": "6a4e5572cfd48e7b0b4e08d9",
+      "path": "/rest/apps/6a4e5572cfd48e7b0b4e08d9/records",
+      "allowed_fields": [
+        "bezeichnung",
+        "fahrzeug_objekt",
+        "faelligkeitsdatum",
+        "durchfuehrungsdatum",
+        "status",
+        "kosten",
+        "werkstatt",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Wartungsprotokolle — Formular"
+    }
+  ]
+}
